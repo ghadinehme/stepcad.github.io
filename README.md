@@ -1,7 +1,7 @@
 # StepCAD project page
 
 Project page for **StepCAD: Mesh-to-CAD Code Generation via LLM Policy and Geometry-Guided Search**
-([arXiv:2610.03799](https://arxiv.org/abs/2610.03799)), Ghadi Nehme and Faez Ahmed, MIT.
+(NeurIPS 2026, [arXiv:2610.03799](https://arxiv.org/abs/2610.03799)), Ghadi Nehme and Faez Ahmed, MIT.
 
 Live at https://ghadinehme.com/stepcad.github.io/
 
